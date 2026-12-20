@@ -1,9 +1,7 @@
 <h3> Hey! I´m Lucas Henrique! 👋 </h3>
 
 - 💻 &nbsp; Fullstack Developer.
-- 🤔 &nbsp; Exploring new technologies.
-- 🌱 &nbsp; Learning Typescript and NEXTJS.
-
+- 
 <h3> :rocket: &nbsp;My skills </h3>
 
 **Programming Languages**
