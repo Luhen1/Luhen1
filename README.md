@@ -38,18 +38,6 @@
   ![Eclipse](https://img.shields.io/badge/-Eclipse-333333?style=flat&logo=eclipse-ide&logoColor=2C2255)
   ![Trello](https://img.shields.io/badge/-Trello-333333?style=flat&logo=trello&logoColor=007ACC)
 
-<br/>
-
-## **Github Stats**
-<a href="https://github.com/Luhen1">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Luhen1&theme=dracula&hide_langs_below=1" />
-</a>
-<a href="https://github.com/Luhen1">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Luhen1&theme=dracula&show_icons=true" />
-</a>
-
-<br/>
-
 [instagram]: https://www.instagram.com/luhen97x/
 [twitter]: https://twitter.com/LuhenDev
 [linkedin]: https://www.linkedin.com/in/lucas-da-silva-6ba464121
