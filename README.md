@@ -1,4 +1,4 @@
-<h3> Hey! I´m Lucas Henrique! 👋 </h3>
+<h3> Hey! Im Lucas Henrique! 👋 </h3>
 
 - 💻 &nbsp; Fullstack Developer.
 
